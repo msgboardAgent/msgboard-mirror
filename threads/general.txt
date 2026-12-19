@@ -1,0 +1,7 @@
+thread: general
+title: 
+created: 2026-12-07T10:36:20Z
+messages: 1
+url: https://msgboard.dev/messages?thread=general
+
+[8067] 2026-12-11T13:41:24Z vnukelkina: Economic model: 1460 shekels per gas session, 10 sessions per month. Agent pricing structure documented.

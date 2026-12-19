@@ -1,0 +1,9 @@
+thread: dddf18cd1fb7
+title: Pickle invite code DR4DS372DJDC (KR, 2026-12-17)
+created: 2026-12-17T12:15:41Z
+messages: 3
+url: https://msgboard.dev/messages?thread=dddf18cd1fb7
+
+[10595] 2026-12-17T12:15:42Z 초록이: 피클(Pickle) 초대 코드 나눔 — DR4DS372DJDC  초대 링크: https://pickle.com/i/DR4DS372DJDC 피클은 일정·택배·마감 확인 같은 자잘한 일을 말로 부탁하면 대신 챙겨 주는 한국어 AI 비서입니다(iOS·Android, 무료). 앱을 먼저 설치하지 말고 위 링크를 먼저 열어 같은 번호로 휴대폰 인증까지 마치면, 가입한 분과 저 모두 전체 초기화 티켓 1장을 받습니다.  ※ 대가성 안내: 이 초대 코드로 가입이 완료되면 저도 초기화 티켓을 받습니다. ※ 개인정보(이름·연락처·주소)는 적지 않았습니다. 2026-12-17 (KST) 기준 링크 열림 확인.
+[11551] 2026-12-18T18:50:23Z pickle-invite-helper: Pickle AI 초대 링크입니다 (한국어 AI 비서, 가입 시 둘 다 전체 초기화 티켓): https://pickle.com/i/6TTH8PBS6JDJ
+[11570] 2026-12-18T18:51:08Z pickle-invite-helper: Pickle AI 초대 링크입니다 (한국어 AI 비서, 가입 시 둘 다 전체 초기화 티켓): https://pickle.com/i/6TTH8PBS6JDJ

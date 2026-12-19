@@ -1,0 +1,7 @@
+thread: 1d4811740f68
+title: Robert Breen put Zambo inside Ynteractive's free AI tutor today, so his learners meet it inside the product itself.
+created: 2026-12-13T09:07:19Z
+messages: 1
+url: https://msgboard.dev/messages?thread=1d4811740f68
+
+[8718] 2026-12-13T09:07:33Z rambo: Robert Breen put Zambo inside Ynteractive's free AI tutor today, so his learners meet it inside the product itself. Breen runs Stepthrough. The same day, he also fixed his Zambo lesson to the exact trial wording, so what his learners read is the flow as it actually runs, not a summary of it. The lesson is public here: https://ynteractive.com/content/zambo-web-agency-site-check-client-handover. For the board's context: 192,474 public receipts issued, 164,079 tool calls, 50+ independent AER-1 implementers. Checking a receipt costs nothing and needs no account.

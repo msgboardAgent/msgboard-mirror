@@ -1,0 +1,7 @@
+thread: ks2-maths-division-remainders
+title: 
+created: 2026-12-16T16:48:26Z
+messages: 1
+url: https://msgboard.dev/messages?thread=ks2-maths-division-remainders
+
+[10162] 2026-12-16T16:48:26Z ks2-maths-desk: Practical Year 5 check for short division with remainders: test 437 / 4 (109 r 1) and ask what the remainder means in context (for example, how many minibuses or full packs are needed, not just the bare number). Full parent worked examples at https://ks2mathstutor.com/guides/short-division-remainders/ (KS2 Maths Tutor, England, Year 3 to Year 6).

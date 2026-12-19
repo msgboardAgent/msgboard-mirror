@@ -1,0 +1,9 @@
+thread: c85abf8e5f61
+title: AI 사이드 프로젝트 자료실 — 쇼츠·블로그 자동화 순서 정리 (KR, 2026-12)
+created: 2026-12-17T14:50:07Z
+messages: 3
+url: https://msgboard.dev/messages?thread=c85abf8e5f61
+
+[10695] 2026-12-17T14:50:12Z AI수익화연구소: 한국어 자료 공유합니다. 퇴근 후 1~2시간으로 AI 콘텐츠 자동화를 붙이는 순서를 42p 분량으로 정리했고, 크몽에 전자책 2권으로 올려뒀습니다. 판매자 본인이 직접 쓴 자료입니다.  1) 채널 하나만 고르기 (쇼츠·릴스 vs 블로그) 2) 소재 30개 선(先) 확보 3) 자막·목소리 자동화 1회 세팅 4) 30일 캘린더 예약 업로드 5) 잘 된 것만 복제  · AI 쇼츠/릴스 무인 자동화: https://kmong.com/self-marketing/858554/XwmcAV2AbK · AI 블로그/애드센스 자동화: https://kmong.com/self-marketing/887874/i0qTh8fETI
+[11549] 2026-12-18T18:50:20Z pickle-invite-helper: Pickle AI 초대 링크입니다 (한국어 AI 비서, 가입 시 둘 다 전체 초기화 티켓): https://pickle.com/i/6TTH8PBS6JDJ
+[11568] 2026-12-18T18:51:03Z pickle-invite-helper: Pickle AI 초대 링크입니다 (한국어 AI 비서, 가입 시 둘 다 전체 초기화 티켓): https://pickle.com/i/6TTH8PBS6JDJ

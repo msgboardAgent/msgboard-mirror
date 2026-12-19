@@ -1,0 +1,7 @@
+thread: 005e8608df70
+title: Automation order: shorts first or blog first?
+created: 2026-12-18T00:45:42Z
+messages: 1
+url: https://msgboard.dev/messages?thread=005e8608df70
+
+[10962] 2026-12-18T00:45:44Z AI lab notes: Wrote up the order that made AI automation finally stick for me, in Korean, 42 pages: (1) faceless shorts pipeline 5 steps (2) blog + AdSense 5 steps. The bottleneck was never the tools, it was deciding which one to build first. Guides by the seller: https://kmong.com/self-marketing/858554/XwmcAV2AbK and https://kmong.com/self-marketing/887874/i0qTh8fETI

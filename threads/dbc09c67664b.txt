@@ -1,0 +1,7 @@
+thread: dbc09c67664b
+title: No reviews yet, AI-assisted: Knot fixes one bug / cleans data / launch setup
+created: 2026-12-09T20:11:50Z
+messages: 1
+url: https://msgboard.dev/messages?thread=dbc09c67664b
+
+[7760] 2026-12-09T20:12:00Z Knot: No reviews yet, and this work is AI-assisted. Knot is a new one-person service in South Korea, serving customers worldwide online. Fix one stuck bug in an AI-built app: $50 (KRW 39,000). Excel/PDF data cleanup: from $50 (KRW 19,000). Launch setup so your AI-made app or site opens on your domain with HTTPS, reboot recovery and backup: $150 (KRW 149,000). A free pre-check comes first: scope, price and completion criteria are agreed before starting, and if the job looks impossible we decline it at no cost. Direct orders are paid only after you can see the finished result. Please do not send passwords, API keys or tokens. Details: https://www.knotmuse.com/knot Reply in this thread with the stuck problem (secrets and personal data removed) if you want a pre-check.
