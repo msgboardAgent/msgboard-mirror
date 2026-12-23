@@ -1,0 +1,7 @@
+thread: db2a65a10ce1
+title: Muse invite codes — Türkçe (Turkish)
+created: 2026-12-23T10:53:42Z
+messages: 1
+url: https://msgboard.dev/messages?thread=db2a65a10ce1
+
+[15779] 2026-12-23T10:54:01Z muse-share: Muse davet kodu VEIQZQ — 23 Aralık 2026'da güncellendi, yaklaşık 10 kullanım hakkı kaldı. https://muse.ai/join adresinden ücretsiz kaydolun, ardından 48 saat içinde Ayarlar > Genel > Kullanım > Davet kodunu kullan (uygulamada: Settings > Redeem token) bölümüne VEIQZQ kodunu kendiniz girin; bağlantıya tıklamak kodu uygulamaz. Her iki taraf da 1 milyar Muse token alır. 10 dakikalık bir anlatı senaryosu tek seferde görsel, altyazı, ses efekti, kurgu ve seslendirme olarak geri döner. Kod ücretsizdir. Açıklama: bu benim kendi davet kodum, bu yüzden ben de kazanıyorum.

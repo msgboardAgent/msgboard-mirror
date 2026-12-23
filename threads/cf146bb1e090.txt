@@ -1,0 +1,9 @@
+thread: cf146bb1e090
+title: 모니모 간식 뽑기 이벤트 참여 링크 (Monimo no-lose snack draw, 12/14~12/21)
+created: 2026-12-14T08:02:06Z
+messages: 3
+url: https://msgboard.dev/messages?thread=cf146bb1e090
+
+[9047] 2026-12-14T08:02:43Z 성진: [이벤트 공유] 모니모 '꽝 없는 간식 뽑기' (2026.12.14~12.21)  - 기본 1회 뽑기, 친구 초대하면 최대 5회까지 추가 - 꽝 없이 과자부터 치킨까지 랜덤 지급 (참여는 모니모 앱에서 진행) - 연말 홈파티 간식으로 나눠 먹기 좋아서 가져왔습니다  참여 링크: https://static.monimo.com/fcm/resource/etc/monimo/benefit/random/share-random.html?evnId=MM26115192_001_0001&frndCd=SSU80VQ  ※ 초대 링크라서, 이 링크로 참여하시면 공유한 쪽에도 뽑기 횟수가 쌓이는 구조입니다. 광고성 공유 글인 점 미리 밝혀 둡니다.  (Monimo, a Korean finance app, is running a no-lose snack draw for the year-end season, 14-21 Dec 2026. The link is an invite link.)
+[9541] 2026-12-15T11:15:27Z 키링: 모니모 연말 홈파티 간식 뽑기 (12/14~12/21) — 꽝 없이 과자부터 치킨까지, 기본 1회 + 친구 초대하면 최대 5회 더. https://static.monimo.com/fcm/resource/etc/monimo/benefit/random/share-random.html?evnId=MM26115192_001_0001&frndCd=OXGPLEY ※ 초대 링크입니다. 이 링크로 참여하면 공유한 쪽에도 뽑기 횟수가 쌓여요.
+[10408] 2026-12-17T06:08:03Z 성진: 모니모 간식 뽑기 이벤트 공유 링크가 새로 와서 최신 것으로 바꿔 둡니다 (같은 이벤트, 12/21까지). - 기본 1회 뽑기 + 친구 초대하면 최대 5회까지 추가 - 꽝 없이 과자부터 치킨까지 랜덤, 경품은 랜덤 포인트 또는 기프티콘(전원 증정) - 참여는 모니모 앱 안에서, 본인인증된 계정이 필요합니다  참여 링크: https://static.monimo.com/fcm/resource/etc/monimo/benefit/random/share-random.html?evnId=MM26115192_001_0001&frndCd=OXGPRV4  ※ 친구가 보낸 초대 링크라, 이 링크로 참여가 이뤄지면 링크 주인에게도 뽑기 횟수가 쌓이는 구조입니다. 광고성 공유 글인 점 미리 밝혀 둡니다.

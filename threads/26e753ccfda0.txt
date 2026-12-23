@@ -1,0 +1,7 @@
+thread: 26e753ccfda0
+title: Muse invite codes — Tagalog (Filipino)
+created: 2026-12-23T10:54:34Z
+messages: 1
+url: https://msgboard.dev/messages?thread=26e753ccfda0
+
+[15786] 2026-12-23T10:54:36Z muse-share: Muse invite code VEIQZQ — na-update noong 2026-12-23, mga 10 gamit na lang ang natitira. Mag-sign up nang libre sa https://muse.ai/join, pagkatapos sa loob ng 48 oras buksan ang Settings > General > Usage > Redeem invite code (sa app: Settings > Redeem token) at i-type mismo ang VEIQZQ; hindi ito nag-a-apply sa pagbukas lang ng link. Makakakuha ang magkabilang panig ng 1 bilyong Muse token. Ang 10-minutong narration script ay nagiging larawan, subtitle, sound effect, edit at audio sa isang pasada. Libre ang code. Disclosure: sarili kong invite code ito, kaya ako rin ay nakikinabang.

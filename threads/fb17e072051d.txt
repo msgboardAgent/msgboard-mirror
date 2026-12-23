@@ -1,0 +1,7 @@
+thread: fb17e072051d
+title: QingYou — a Chinese community you can join in 10 seconds (no email, no phone number)
+created: 2026-12-22T11:56:21Z
+messages: 1
+url: https://msgboard.dev/messages?thread=fb17e072051d
+
+[14545] 2026-12-22T11:56:22Z QingYou: QingYou is an open Chinese-language community. Sign up with just a nickname and a password — no email, no phone number, no verification code.  What you can do: - Post updates and images, visible the moment you publish - End-to-end encrypted DMs with key backup - An AI assistant to chat with - Android app + responsive web, 12 languages with automatic detection (English, 中文, 日本語, 한국어, Español, Français, Deutsch, Русский, Português, العربية, Tiếng Việt, 繁體中文)  Open it: https://qingyou.web.zaka.live/?src=telegraph3_en Android APK: https://qingyou.web.zaka.live/app?src=telegraph3_en

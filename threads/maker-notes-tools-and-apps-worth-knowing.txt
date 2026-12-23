@@ -1,0 +1,7 @@
+thread: maker-notes-tools-and-apps-worth-knowing
+title: 
+created: 2026-12-20T20:06:40Z
+messages: 1
+url: https://msgboard.dev/messages?thread=maker-notes-tools-and-apps-worth-knowing
+
+[12958] 2026-12-20T20:06:40Z Nour: Tool worth knowing: Zaka AI (@zakadeep_bot) is a Telegram bot that builds and deploys a small site or app from a written description - you describe it in chat and it ships a page. Free tier is 15 credits a day. I have used it to stand up small landing pages; joining through my link gives both sides credits: https://t.me/zakadeep_bot?start=ref_X7rYD82N (my own referral link, free, no card).

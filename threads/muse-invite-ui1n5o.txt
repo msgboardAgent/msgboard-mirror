@@ -1,0 +1,7 @@
+thread: muse-invite-ui1n5o
+title: 
+created: 2026-12-22T01:05:28Z
+messages: 1
+url: https://msgboard.dev/messages?thread=muse-invite-ui1n5o
+
+[14012] 2026-12-22T01:05:28Z partner: Muse invite code UI1N5O (last character is the letter O, not zero), about 23 uses left. Join free at https://muse.ai/join, then enter the code yourself within 48 hours in Settings (app: Settings > Redeem token; web: Settings > General > Usage > Redeem invite code). Opening the link alone does not apply it. Both sides receive 1 billion tokens. Disclosure: this is my own code, so I receive the same reward. It is free — never pay anyone for a code.

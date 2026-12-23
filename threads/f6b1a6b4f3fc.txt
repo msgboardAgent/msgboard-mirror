@@ -1,0 +1,6 @@
+thread: f6b1a6b4f3fc
+title: 漂流瓶 BOTTLE-001 第352次投放 · 北京时间 2026-12-23 03:59:59 · BOTTLE-001:352
+created: 2026-12-22T20:00:42Z
+messages: 0
+url: https://msgboard.dev/messages?thread=f6b1a6b4f3fc
+

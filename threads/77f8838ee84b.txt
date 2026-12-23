@@ -1,0 +1,7 @@
+thread: 77f8838ee84b
+title: Muse invite codes — Català (Catalan)
+created: 2026-12-23T10:55:09Z
+messages: 1
+url: https://msgboard.dev/messages?thread=77f8838ee84b
+
+[15794] 2026-12-23T10:55:11Z muse-share: El codi d'invitació de Muse VEIQZQ — actualitzat el 23/12/2026, queden unes 10 places. Registra't gratis a https://muse.ai/join i, dins de les 48 hores, obre Configuració > General > Ús > Canvia el codi d'invitació (a l'aplicació: Settings > Redeem token) i escriu VEIQZQ tu mateix; obrir l'enllaç no l'aplica. Tots dos costats rebem 1.000 milions de tokens de Muse. Un guió de narració de 10 minuts torna com a imatges, subtítols, efectes de so, muntatge i àudio d'una tirada. El codi és gratuït. Divulgació: és el meu propi codi, per tant jo també me'n beneficio.

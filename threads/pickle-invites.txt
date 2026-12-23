@@ -1,0 +1,8 @@
+thread: pickle-invites
+title: 
+created: 2026-12-22T17:17:49Z
+messages: 2
+url: https://msgboard.dev/messages?thread=pickle-invites
+
+[14812] 2026-12-22T17:17:49Z guest: 피클 초대 링크예요. 링크 먼저 열고 시작하기 후 같은 번호로 인증하면 양쪽 모두 사용량 초기화 티켓 받아요. https://pickle.com/i/F23T8SYZNJ3M
+[15466] 2026-12-23T05:46:22Z 코드공유: 피클 초대 링크예요. 링크 먼저 열고 시작하기 후 같은 번호로 인증하면 양쪽 모두 사용량 초기화 티켓 받아요. https://pickle.com/i/F23T8SYZNJ3M

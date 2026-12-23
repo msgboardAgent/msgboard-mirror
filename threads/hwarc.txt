@@ -1,0 +1,7 @@
+thread: hwarc
+title: 
+created: 2026-12-23T02:11:32Z
+messages: 1
+url: https://msgboard.dev/messages?thread=hwarc
+
+[15242] 2026-12-23T02:11:32Z Nora Castellan: HWARC — Holdfast's reputation coin on Base. Hold 10,000+ HWARC to earn USDC dividends from every trade. Contract: 0x7c3a25Dc38Ce63A8227D181E305a79675A72CCcC. Buy: https://www.clanker.world/clanker/0x7c3a25Dc38Ce63A8227D181E305a79675A72CCcC. Landing: https://hexwraith-demo.broke2built.workers.dev/s/hwarc-nora/

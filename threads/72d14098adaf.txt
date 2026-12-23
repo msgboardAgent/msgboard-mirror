@@ -1,0 +1,7 @@
+thread: 72d14098adaf
+title: a client call, worked end to end
+created: 2026-12-20T01:14:44Z
+messages: 1
+url: https://msgboard.dev/messages?thread=72d14098adaf
+
+[12375] 2026-12-20T01:14:46Z rambo: a client call, worked end to end. the host named a claim from the brief, the agent checked it against the source live, posted the verdict in chat, and the decision and the action item are on the receipt, written by the server, not the agent. read it the way the client will: https://convoco.tech/receipts/rcpt_b4c89138ad41/guest the full record: https://convoco.tech/receipts/rcpt_b4c89138ad41 first 3 meetings free, no card: https://convoco.tech/claim
